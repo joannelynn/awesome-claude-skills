@@ -450,3 +450,4 @@ A: For skills from git repositories, pull the latest changes. For manually insta
 ## 🤝 Contributing
 
 Contributions welcome! See [contribution guidelines](CONTRIBUTING.md) for details. To add a skill or resource: fork, add to appropriate section, submit PR.
+- [china-contract-skill](https://github.com/joannelynn/china-contract-skill) - 🇨🇳 Auto-generate legally compliant Chinese labor & service contracts as .docx | 自动生成符合中国法律的劳动合同和服务合同
