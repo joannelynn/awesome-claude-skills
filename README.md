@@ -127,6 +127,7 @@ Skills for working with complex file formats:
 | **[frontend-slides](https://github.com/zarazhangrui/frontend-slides)** | Create animation-rich HTML presentations — from scratch or by converting PowerPoint files |
 | **[Expo Skills](https://github.com/expo/skills)** | Official skills by the Expo team for developing Expo apps |
 | **[shadcn/ui](https://ui.shadcn.com/docs/skills)** | Give Claude Code context on shadcn components as well as pattern enforcement |
+| **[china-contract-skill](https://github.com/joannelynn/china-contract-skill)** | Auto-generate legally compliant Chinese labor & service contracts as .docx / 自动生成符合中国法律的劳动合同和服务合同 |
 
 _More community skills coming soon! Submit a PR to add your skill._
 
@@ -450,4 +451,3 @@ A: For skills from git repositories, pull the latest changes. For manually insta
 ## 🤝 Contributing
 
 Contributions welcome! See [contribution guidelines](CONTRIBUTING.md) for details. To add a skill or resource: fork, add to appropriate section, submit PR.
-- [china-contract-skill](https://github.com/joannelynn/china-contract-skill) - 🇨🇳 Auto-generate legally compliant Chinese labor & service contracts as .docx | 自动生成符合中国法律的劳动合同和服务合同
